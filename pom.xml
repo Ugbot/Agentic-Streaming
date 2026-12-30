@@ -52,7 +52,7 @@
         <!-- 1.18.40 was the first release to support JDK 25; staying current here keeps a
              future baseline bump from being blocked by annotation processing. -->
         <lombok.version>1.18.48</lombok.version>
-        <jackson.version>2.18.10</jackson.version>
+        <jackson.version>2.18.11</jackson.version>
     </properties>
 
     <dependencyManagement>
